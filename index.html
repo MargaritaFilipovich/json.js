@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        form {
+            margin-bottom: 20px;
+        }
+        input {
+            display: block;
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 300px;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        </style>
+    
+
+    <form id="contact-form">
+        <input type="hidden" id="contact-id" />
+        <input type="text" id="first-name" placeholder="Ім’я" required />
+        <input type="text" id="last-name" placeholder="Прізвище" required />
+        <input type="tel" id="phone" placeholder="Телефон" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <button type="submit">Зберегти</button>
+    </form>
+    
+    <ul id="contacts-list"></ul>
+    
+    <script src="./index.js" type="module"></script>
+</body>
+</html>
